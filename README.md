@@ -117,7 +117,7 @@ Transaction Input → Preprocessing → Feature Engineering → ML Model → Fra
 ![risk_level_distribution](images/risk_level_distribution.png)
 
 ### 🔹 countrywise_rIsk
-![countrywise_rIsk](images/countrywise_rIsk.png)
+![countrywise_rIsk](images/countrywise_risk.png)
 
 ### 🔹 merchant_risk
 ![merchant_risk](images/merchant_risk.png)
